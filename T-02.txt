@@ -1,0 +1,6 @@
+DS-US-02 View assigned motorcycle delivery tasks
+
+
+As a Delivery Staff, I want to view assigned motorcycle delivery tasks, so that I can identify the motorcycles I need to deliver.
+
+Acceptance criteria: The dashboard displays the staff member's assigned delivery tasks with relevant booking information.
